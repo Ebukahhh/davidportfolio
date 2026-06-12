@@ -37,7 +37,7 @@ export function Projects() {
         "A full-stack registration and payment automation portal designed for campus trade fairs. It handles vendor onboarding with conditional pricing logic for students versus external exhibitors and integrates automated payment processing for instant stand bookings.",
       tags: ["Next.js", "Supabase", "Paystack API"],
       image: "/hustlehub-project.png",
-      liveUrl: "#",
+      liveUrl: "https://hustle-hub-six.vercel.app/",
       githubUrl: "https://github.com/Ebukahhh",
     },
     {
