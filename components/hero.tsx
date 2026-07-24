@@ -113,7 +113,7 @@ export function Hero() {
                 </Button>
               </Link>
 
-              <a href="/resume.pdf" download>
+              <a href="https://drive.google.com/file/d/1333UNaZpCc9pCxyODcnJu4rVUtIIAwNA/view?usp=sharing" target="_blank" rel="noopener noreferrer">
                 <Button
                   size="lg"
                   variant="outline"
