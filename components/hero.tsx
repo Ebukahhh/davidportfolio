@@ -154,6 +154,18 @@ export function Hero() {
                   <p className="text-xl font-semibold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
                     Web Developer & Payment Integration Specialist
                   </p>
+                  <p className="text-sm font-semibold text-muted-foreground mt-1.5 flex items-center gap-1.5">
+                    Technical Lead ·{" "}
+                    <a
+                      href="https://flagiq.ai"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-accent font-bold hover:text-accent/80 transition-colors underline underline-offset-2 decoration-accent/40 hover:decoration-accent"
+                    >
+                      FlagIQ
+                    </a>{" "}
+                    <span className="text-muted-foreground/70 text-xs">— AI Agency</span>
+                  </p>
                 </motion.div>
 
                 {/* Expertise */}

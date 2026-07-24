@@ -13,6 +13,19 @@ export function Journey() {
 
     const journeyItems = [
         {
+            period: "Nov 2025 – Present",
+            title: "Technical Lead",
+            company: "FlagIQ",
+            companyUrl: "https://flagiq.ai",
+            achievements: [
+                "Technical lead at FlagIQ, an AI automation agency specialising in intelligent workflow optimisation for businesses",
+                "Lead all technical architecture and engineering decisions — from full-stack web apps to AI-powered integrations",
+                "Architecting production-ready applications across fintech, e-commerce, and health-tech sectors",
+                "Driving the agency's engineering culture: code quality, system design, and delivery velocity",
+            ],
+            isCurrent: true,
+        },
+        {
             period: "March 2024 – May 2024",
             title: "Frontend Engineering Intern",
             company: "INNGEN",
@@ -84,7 +97,7 @@ export function Journey() {
                                 initial={{ scale: 0 }}
                                 animate={isInView ? { scale: 1 } : { scale: 0 }}
                                 transition={{ delay: 0.2 + index * 0.2, duration: 0.3 }}
-                                className="absolute -left-[37px] top-1 w-4 h-4 rounded-full bg-primary border-4 border-background"
+                                className={`absolute -left-[37px] top-1 w-4 h-4 rounded-full bg-primary border-4 border-background ${item.isCurrent ? "ring-2 ring-primary/40 ring-offset-1 ring-offset-background" : ""}`}
                                 style={{ opacity: 1 - index * 0.15 }}
                             />
 
@@ -93,9 +106,27 @@ export function Journey() {
                                     <div className="text-sm text-primary font-bold mb-2 flex items-center gap-2">
                                         {item.isAward && <Award className="h-4 w-4" />}
                                         {item.period}
+                                        {item.isCurrent && (
+                                            <span className="text-[10px] px-2 py-0.5 rounded-full bg-primary/15 text-primary border border-primary/30 font-bold tracking-wider uppercase">
+                                                Current
+                                            </span>
+                                        )}
                                     </div>
                                     <div className="font-bold text-2xl mb-1">{item.title}</div>
-                                    <div className="text-muted-foreground font-medium mb-3">{item.company}</div>
+                                    <div className="text-muted-foreground font-medium mb-3">
+                                        {item.companyUrl ? (
+                                            <a
+                                                href={item.companyUrl}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="text-accent hover:text-accent/80 transition-colors hover:underline underline-offset-2"
+                                            >
+                                                {item.company}
+                                            </a>
+                                        ) : (
+                                            item.company
+                                        )}
+                                    </div>
                                 </div>
 
                                 {item.certificateUrl && (
