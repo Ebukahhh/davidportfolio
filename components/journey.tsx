@@ -13,15 +13,15 @@ export function Journey() {
 
     const journeyItems = [
         {
-            period: "Nov 2025 – Present",
+            period: "Jan 2026 – Present",
             title: "Technical Lead",
             company: "FlagIQ",
-            companyUrl: "https://flagiq.ai",
+            companyUrl: "https://www.flagiq.org",
             achievements: [
-                "Technical lead at FlagIQ, an AI automation agency specialising in intelligent workflow optimisation for businesses",
-                "Lead all technical architecture and engineering decisions — from full-stack web apps to AI-powered integrations",
-                "Architecting production-ready applications across fintech, e-commerce, and health-tech sectors",
-                "Driving the agency's engineering culture: code quality, system design, and delivery velocity",
+                "Lead the engineering of custom AI solutions — including AI Voice Agents, automation pipelines, and bespoke web applications — helping African businesses streamline operations and scale growth",
+                "Architected and built TimoTimo, an agritech marketplace connecting Nigerian farmers directly with consumers, featuring automated order management and 24h logistics",
+                "Developed automation pipelines and real-time analytics dashboards that eliminate manual data-entry and surface unified sales and performance insights for clients",
+                "Delivered technical expertise for the Flag Skool AI Mastery Class — a structured bootcamp training professionals to build production-ready AI agents, chatbots, and workflow automations",
             ],
             isCurrent: true,
         },

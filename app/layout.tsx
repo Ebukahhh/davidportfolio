@@ -3,6 +3,7 @@ import type { Metadata } from "next"
 import { Geist, Geist_Mono, Space_Grotesk } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import { Toaster } from "sonner"
+import { CustomCursor } from "@/components/custom-cursor"
 import "./globals.css"
 
 const _geist = Geist({ subsets: ["latin"] })
@@ -31,6 +32,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`dark ${spaceGrotesk.variable}`}>
       <body className={`font-sans antialiased`}>
+        <CustomCursor />
         {children}
         <Toaster position="top-center" richColors />
         <Analytics />
